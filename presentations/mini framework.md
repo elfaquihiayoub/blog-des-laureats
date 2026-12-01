@@ -248,9 +248,6 @@ ArticleService / CategorieService
 <!-- _class: blank -->
 <!-- _paginate: false -->
 
-# Avantages de cette organisation
-
----
 
 # Pourquoi cette architecture ?
 
