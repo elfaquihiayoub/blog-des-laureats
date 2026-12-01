@@ -60,6 +60,18 @@ style: |
     color: #ffffff;
   }
 
+  section.lead .logos {
+    align-items: center;
+    display: flex;
+    gap: 34px;
+    justify-content: center;
+    margin-top: 20px;
+  }
+
+  section.lead .logos img {
+    object-fit: contain;
+  }
+
   section.blank {
     background: linear-gradient(135deg, #0f172a 0%, #163b72 100%);
     color: #ffffff;
@@ -104,6 +116,11 @@ style: |
 ## Blog des Lauréats de l’EFP
 
 **Article · Catégorie · Router · Service · MVC**
+
+<div class="logos">
+  <img src="assets/solicode.png" width="220" height="58" alt="Logo Solicode">
+  <img src="assets/ofppt.png" width="90" height="90" alt="Logo OFPPT">
+</div>
 
 ---
 
