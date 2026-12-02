@@ -255,7 +255,7 @@ Kanban est un tableau visuel permettant de suivre l'avancement des tâches.
 | To Do | In Progress | Review / Testing | Done |
 |---|---|---|---|
 | T-02 | T-03 | — | T-01 |
-| T-04 | | | |
+
 
 ### Les colonnes
 
