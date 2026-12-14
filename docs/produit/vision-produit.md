@@ -1,100 +1,35 @@
 # Vision Produit – Blog des Lauréats
 
-## 1. Énoncé de la Vision Produit
+## 1. Point de Vue (POV)
 
-Faire du **Blog des Lauréats** une plateforme dédiée à la communauté Solicode, permettant aux apprenants de mieux préparer leur insertion professionnelle grâce aux expériences réelles des diplômés, tout en offrant à ces derniers un espace pour partager leurs parcours, valoriser leurs compétences et gagner en visibilité auprès des recruteurs et de l'équipe pédagogique.
+- **Pour qui :**
+  - **Les apprenants :** qui cherchent à mieux comprendre le monde professionnel et à préparer leur accès aux stages et à l'emploi.
+  - **Les lauréats diplômés :** qui souhaitent partager leurs expériences et valoriser leurs compétences et leurs parcours.
+  - **L'équipe pédagogique :** qui souhaite maintenir le lien avec les lauréats et accompagner les apprenants dans leur insertion professionnelle.
 
-### Publics cibles
+- **Besoin :** Disposer d'un espace centralisé pour découvrir des expériences professionnelles réelles, partager des conseils et consulter les profils des lauréats.
 
-- **Apprenants – Bénéficiaires principaux :** Découvrir les parcours professionnels des lauréats, comprendre les exigences du monde professionnel et mieux préparer leur accès aux stages et à l'emploi.
-- **Lauréats – Contributeurs :** Partager leurs expériences après Solicode, raconter leurs réussites et leurs difficultés et présenter leurs compétences à travers des profils professionnels.
-- **Recruteurs et formateurs – Parties prenantes :** Découvrir les profils, les compétences, les CV et les parcours professionnels des lauréats.
+- **Problème actuel :** Les apprenants ont des difficultés à trouver des informations concrètes sur les parcours après Solicode et les exigences du monde professionnel. De leur côté, les lauréats disposent de peu d'espaces dédiés pour partager leurs expériences et présenter leurs compétences aux recruteurs.
 
----
+## 2. Vision Produit (Product Goal)
 
-## 2. Elevator Pitch
+Développer le **Blog des Lauréats**, une plateforme web dédiée à la communauté Solicode, qui permet aux apprenants de mieux préparer leur insertion professionnelle grâce aux expériences des diplômés.
 
-**Pour** les apprenants et les lauréats de Solicode,
+La plateforme permet également aux lauréats de partager leurs parcours, de présenter leurs compétences à travers des profils professionnels et de gagner en visibilité auprès des apprenants, des formateurs et des recruteurs.
 
-**qui** souhaitent mieux préparer leur insertion professionnelle, partager leurs expériences et valoriser leurs compétences,
+## 3. Piliers du Projet
 
-**le Blog des Lauréats** est une plateforme web communautaire de partage d'expériences et de visibilité professionnelle,
+1. **Partage d'expérience :** Permettre aux lauréats de publier des articles sur leurs parcours, leurs réussites, leurs difficultés et leurs expériences professionnelles.
 
-**qui** permet aux apprenants de découvrir des parcours professionnels réels et aux lauréats de présenter leurs expériences, leurs compétences et leurs réussites à travers des articles et des profils professionnels.
+2. **Profils auteurs :** Présenter chaque lauréat à travers un profil professionnel contenant sa biographie, sa formation, ses compétences, ses expériences, ses projets et son CV.
 
-**Contrairement** aux réseaux sociaux généralistes,
+3. **Qualité éditoriale :** Vérifier les comptes des lauréats et modérer les articles avant leur publication, avec les statuts `brouillon`, `en attente`, `publié` et `archivé`.
 
-**notre produit** propose un espace dédié à la communauté Solicode qui facilite la découverte des profils professionnels des lauréats et centralise leurs expériences dans un environnement organisé et accessible.
+4. **Simplicité :** Proposer une plateforme accessible sur ordinateur et téléphone, avec une navigation claire, des contenus organisés et une recherche simple.
 
----
+## 4. Objectifs chiffrés
 
-## 3. Product Goal officiel Scrum
+- **30 lauréats contributeurs** durant la première année.
+- **50 articles publiés** durant les six premiers mois.
+- **Temps de chargement :** viser moins de 300 ms pour les pages principales.
 
-Développer une plateforme web fonctionnelle permettant aux apprenants de Solicode de découvrir les expériences professionnelles des lauréats afin de mieux comprendre le monde du travail et de préparer leur accès aux stages et à l'emploi.
-
-En parallèle, la plateforme doit permettre aux lauréats vérifiés de partager leurs parcours professionnels et de présenter leurs compétences à travers des profils publics consultables par les apprenants, les recruteurs et les formateurs.
-
-### Fonctionnalités principales
-
-**Pour les apprenants :**
-- Consulter librement les articles et les profils professionnels.
-- Découvrir les expériences et les parcours des lauréats.
-- Comprendre les étapes de leur insertion professionnelle.
-- Interagir avec les publications à travers des commentaires.
-
-**Pour les lauréats :**
-- Créer un compte après vérification de leur appartenance à Solicode.
-- Publier des articles racontant leurs expériences après la formation.
-- Créer un profil professionnel public contenant leur formation, leurs expériences, leurs compétences, leurs projets et leur CV.
-
-**Pour les recruteurs et les formateurs :**
-- Consulter les profils professionnels des lauréats.
-- Découvrir leurs compétences, leurs expériences et leurs CV.
-- Lire leurs articles et suivre leurs parcours professionnels.
-
-**Pour l'administration :**
-- Vérifier les comptes des lauréats.
-- Examiner et modérer les articles avant leur publication.
-- Gérer les catégories du blog.
-
-### Périmètre de la première version
-
-Le produit se concentre sur le partage d'expériences professionnelles, la découverte des parcours et la visibilité des lauréats.
-
-Il ne vise pas, dans sa première version, à devenir :
-- Une plateforme de publication et de gestion d'offres d'emploi.
-- Un système de gestion des candidatures.
-- Un outil avancé de recherche et de sélection de candidats.
-- Une plateforme de tutoriels techniques.
-
----
-
-## 4. Critères de Réussite Produit
-
-| Critère | Indicateur | Objectif |
-|---|---|---:|
-| Engagement des lauréats | Nombre de lauréats contributeurs | 30 / première année |
-| Partage d'expérience | Nombre d'articles publiés | 50 / 6 premiers mois |
-| Audience | Nombre de visiteurs uniques | 500 / mois |
-| Engagement des lecteurs | Temps moyen de lecture | Plus de 2 minutes / article |
-
-### Objectifs qualitatifs
-
-- Permettre aux apprenants de mieux comprendre les parcours d'insertion professionnelle.
-- Encourager les lauréats à partager leurs expériences.
-- Améliorer la visibilité des diplômés auprès des recruteurs et des formateurs.
-- Proposer des contenus pertinents et utiles à la communauté Solicode.
-- Faire évoluer la plateforme selon les retours des utilisateurs.
-
----
-
-## 5. Validation formelle
-
-La Vision Produit et le Product Goal ont été définis dans le cadre de l'atelier Scrum. Ils doivent être validés conjointement par l'équipe projet et le Product Owner (Groupe 1).
-
-| Rôle | Nom / Groupe | Signature |
-|---|---|---|
-| Équipe projet | Équipe de développement | __________ |
-| Product Owner | Groupe 1 | __________ |
-
-**Date de validation :** __________
