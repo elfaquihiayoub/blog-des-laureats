@@ -1,6 +1,6 @@
 {
     "hide-files.files": [],
-    "phpunit.php": "C:\\php_8.5\\php.exe",
+    "phpunit.php": "C:\\PHP\\php.exe",
     "phpunit.phpunit": "${workspaceFolder}/src/vendor/bin/phpunit",
     "phpunit.args": [
         "-c",
