@@ -10,15 +10,15 @@ Au Sprint 1, le Visiteur (Youssef), sans compte, réalise deux actions : consult
 ```mermaid
 usecase-beta
     actor Visiteur("Visiteur / Apprenant (Youssef)")
-    systemBoundary "Cas d'utilisation : Visiteur (Itération 1)"
+    systemBoundary "Cas d'utilisation : Visiteur (Itération 1)" {
         UC11(UC1.1 : Consulter la liste des articles publiés)
         UC12(UC1.2 : Lire un article publié complet)
-    end
+    }
     Visiteur -- UC11
     Visiteur -- UC12
-    UC12 ..> : extend UC11
+    UC12 ..> UC11 : extend
 ```
 
-Règles : seuls les articles au statut `publié` sont visibles, les plus récents d'abord sur l'accueil ; un article `brouillon` ou inexistant renvoie une erreur 404.
+Règles : seuls les articles publiés (`is_published = true`) sont visibles, les plus récents d'abord sur l'accueil (`published_at`) ; un article non publié ou inexistant renvoie une erreur 404.
 
 Cette vue évoluera par itération : si le Visiteur gagne de nouvelles actions dans un sprint ultérieur, une nouvelle version portera le numéro de ce sprint, sans effacer l'Itération 1.

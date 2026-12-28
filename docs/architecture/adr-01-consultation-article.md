@@ -6,7 +6,7 @@
 
 ## Contexte
 
-Les règles métier du Sprint 1 (articles `publié` uniquement, récents d'abord sur l'accueil, brouillon ou article inexistant → 404) rendraient le Contrôleur trop lourd s'il les contenait avec les requêtes et l'affichage : code difficile à lire, corriger et tester, responsabilité unique non respectée.
+Les règles métier du Sprint 1 (articles publiés uniquement — `is_published = true`, récents d'abord sur l'accueil selon `published_at`, article non publié ou inexistant → 404) rendraient le Contrôleur trop lourd s'il les contenait avec les requêtes et l'affichage : code difficile à lire, corriger et tester, responsabilité unique non respectée.
 
 ## Options envisagées
 
@@ -26,7 +26,7 @@ flowchart LR
 ```
 
 - **Contrôleur (`ArticleController`) :** reçoit la demande, appelle le Service, renvoie la Vue. Mince : aucune requête, aucune règle métier.
-- **Service (`ArticleService`) :** porte les règles métier (publiés uniquement, récents d'abord, 404 si brouillon/absent) et demande les données au Modèle.
+- **Service (`ArticleService`) :** porte les règles métier (publiés uniquement, récents d'abord, 404 si non publié/absent) et demande les données au Modèle.
 - **Modèle (`Article`) :** communique avec la base de données MySQL.
 - **Vue (Blade) :** affiche l'accueil et l'article complet, responsive ordinateur/téléphone.
 
