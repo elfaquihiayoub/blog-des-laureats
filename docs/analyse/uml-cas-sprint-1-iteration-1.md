@@ -10,13 +10,13 @@ Le périmètre fonctionnel du Sprint 1 contient uniquement les deux cas d'utilis
 ```mermaid
 usecase-beta
     actor Visiteur("Visiteur / Apprenant (Youssef)")
-    systemBoundary "Périmètre : Sprint 1" {
+    systemBoundary "Périmètre : Sprint 1"
         UC11(UC1.1 : Consulter la liste des articles publiés)
         UC12(UC1.2 : Lire un article publié complet)
-    }
+    end
     Visiteur -- UC11
     Visiteur -- UC12
-    UC12 ..> UC11 : extend
+    UC12 ..> : extend UC11
 ```
 
 | Cas | User Story | Résultat |
