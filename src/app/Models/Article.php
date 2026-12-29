@@ -28,13 +28,13 @@ class Article extends Model
     {
         return [
             "is_published" => "boolean",
-            "published_at" => "datatime",
+            "published_at" => "datetime",
             "reading_time" => "integer",
         ];
     }
-        public function scopePublished(Builder $query): Builder
+    public function scopePublished(Builder $query): Builder
     {
-         return $query->where('is_published', true)
+        return $query->where('is_published', true)
             ->whereNotNull('published_at')
             ->where('published_at', '<=', now());
     }
